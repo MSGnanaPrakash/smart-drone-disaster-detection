@@ -1,0 +1,31 @@
+﻿# Local secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Generated output folders
+output_images/
+output_videos/
+detected_only/
+
+# Test videos
+videos/
+
+# Generated CSV files
+detections_log.csv
+confusion_matrix.csv
+confusion_predictions.csv
+eval_sample_confusion.csv
+eval_sample_predictions.csv
+
+# Generated images
+confusion_matrix.png
+eval_sample_confusion.png
+
+# Unused model
+yolov8n.pt
